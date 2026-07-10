@@ -165,3 +165,117 @@ ul{
     line-height: 1.6;
 }
 
+.card-container{
+    display:grid
+    grid-template-columns: repeat(3, 1fr);
+    
+
+}
+.card-head div{
+    background-color: #575757;
+    width: 200px;
+    height: 200px;
+    justify-content: space-between;
+}
+
+
+
+body{
+    background:#f7f7f7;
+}
+
+.pricing{
+    width:1100px;
+    margin:60px auto;
+    text-align:center;
+}
+
+.pricing h1{
+    font-size:48px;
+    margin-bottom:10px;
+}
+
+.pricing p{
+    color:#666;
+    margin-bottom:40px;
+}
+
+.container{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:25px;
+}
+
+.card{
+    background:#fff;
+    border:1px solid #ddd;
+    border-radius:10px;
+    padding:25px;
+    text-align:left;
+}
+
+.pro{
+    background:#0f1c2e;
+    color:#fff;
+}
+
+.card h5{
+    color:#888;
+    margin-bottom:10px;
+}
+
+.card h2{
+    font-size:50px;
+}
+
+.card small{
+    color:#777;
+}
+
+.pro small{
+    color:#ccc;
+}
+
+hr{
+    margin:20px 0;
+    border:0;
+    border-top:1px solid #ddd;
+}
+
+.pro hr{
+    border-color:#32435c;
+}
+
+ul{
+    padding-left:20px;
+}
+
+ul li{
+    margin:12px 0;
+    font-size:14px;
+}
+
+.pro button{
+    background:#2962ff;
+    color:#fff;
+    border:none;
+}
+
+button:hover{
+    opacity:.9;
+}
+
+@media(max-width:768px){
+
+.container{
+grid-template-columns:2, 1fr;
+}
+
+.pricing{
+width:90%;
+}
+.btn-1{
+    width: 20px;
+    height: 20px;
+    text-align: center;
+}
