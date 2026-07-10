@@ -117,15 +117,15 @@ ul{
 }
 
 .pricing-container{
-    display: flex;
-    justify-content: center;
-    gap: 20px;
-    flex-wrap: wrap;
+    display:flex
+    justify-content:space-between
+
+
 
 }
-.info-card{
-    width: 300px;
-}
+
+
+
 
 .speaker-grid{
     display: grid;
@@ -160,11 +160,7 @@ color: aliceblue;
 
 
 
-.person-1 li{
-    width: 120px;
-    height: 120px;
-   
-}
+
 .info-card{
     max-width: 350px;
     height: 500px;
@@ -175,23 +171,9 @@ color: aliceblue;
     
 
 }
-.info-card button{
     
-    height: 30px;
-    padding: 20px;
-    margin: auto;
-}
+   
 
-
-    .info-card-1 button{
-    
-width: 350px;
-    height: 500px;
-    text-align: center;
-    background-color:dimgrey;
-    border-radius: 15px;
-    padding: 20px;
-    }
     .newsletter-cards{
     width:1100px;
     max-width:90%;
@@ -247,12 +229,6 @@ width: 350px;
 }
 
 }
-*{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
-    font-family:Arial, Helvetica, sans-serif;
-}
 
 .footer{
     background:#0f172a;
@@ -275,7 +251,7 @@ width: 350px;
 
 .footer-box p{
     color:#cbd5e1;
-    line-height:28px;
+    
 }
 
 .footer-box ul{
